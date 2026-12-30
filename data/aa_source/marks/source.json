@@ -1,0 +1,50 @@
+[
+  {
+    "origin": "Amazon",
+    "source": "https://artificialanalysis.ai/img/logos/amazon.svg",
+    "retrieved_utc": "2026-12-29T03:26:00Z",
+    "raw_sha256": "3efae6d7e96f46c02fb845e5202388186a5d2b52fe70c2cef09d95b4d6e95751",
+    "rendered": "aa_amazon.png",
+    "mask_sha256": "d2fa3229fe267bd211862fa2cde83ad37c1919fc310983dfbbb7533aea870280"
+  },
+  {
+    "origin": "Baidu",
+    "source": "https://artificialanalysis.ai/img/logos/baidu.svg",
+    "retrieved_utc": "2026-12-29T03:25:59Z",
+    "raw_sha256": "8b8ddc0cb8f7e3c9ce397e10a8fc08fa93fa6143fc576043c766db619d73420e",
+    "rendered": "aa_baidu.png",
+    "mask_sha256": "c45b91cf10467777e7107d61f773b64609a4c80a4b84b891b2cd435e7b5fbc08"
+  },
+  {
+    "origin": "InclusionAI",
+    "source": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
+    "retrieved_utc": "2026-12-29T03:25:59Z",
+    "raw_sha256": "c81a412986ce30bb0baf85b81851455f00ca192e096943834467da18d75fd76c",
+    "rendered": "aa_inclusionai.png",
+    "mask_sha256": "f37d85893a7a0319c5ba20f8e71263836a591c3bc774d66647f7b6c04bb48212"
+  },
+  {
+    "origin": "Subquadratic",
+    "source": "https://artificialanalysis.ai/img/logos/subquadratic.svg",
+    "retrieved_utc": "2026-12-29T03:26:00Z",
+    "raw_sha256": "e17b7f336cf0d550c5563eb906dbe8bbccccb544e8867ad4e822aaef71d31902",
+    "rendered": "aa_subquadratic.png",
+    "mask_sha256": "1cb3c0f78dc607354bdc3f6378923ce78b118856cd18d62838b829ca45b2be6a"
+  },
+  {
+    "origin": "Thinking Machines",
+    "source": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
+    "retrieved_utc": "2026-12-29T03:26:00Z",
+    "raw_sha256": "0274c21863e51416f64da7373e2570f000c6575d3973f5b12373fa5bc4aeb71d",
+    "rendered": "aa_thinkingmachines.png",
+    "mask_sha256": "ecaf0736793c67a024fca3b5a52c7e636fd727a7232ad44024d2fc087b66a90d"
+  },
+  {
+    "origin": "Xiaomi",
+    "source": "https://artificialanalysis.ai/img/logos/xiaomi.svg",
+    "retrieved_utc": "2026-12-29T03:26:00Z",
+    "raw_sha256": "57e336f5e377fc36db3f54456ff3a55f39307457d6fa92ac1fc13fa35d1191f9",
+    "rendered": "aa_xiaomi.png",
+    "mask_sha256": "21fee6c473a6e5c80f41be4ca94df84921f1cd3a87d7daf37c37e8779c3aacae"
+  }
+]
