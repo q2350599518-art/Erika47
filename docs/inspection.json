@@ -1,0 +1,74 @@
+{
+  "film": "silent public edition",
+  "score": "silence",
+  "audio": {
+    "reference_samples": 6504750,
+    "decoded_samples": 6504750,
+    "sample_rate": 44100,
+    "silent": true,
+    "review": false
+  },
+  "video": {
+    "fps": 60.0,
+    "frames": 8850,
+    "expected_frames": 8850,
+    "timestamp_errors": [],
+    "repeated_frames": [],
+    "near_repeats_in_motion": [],
+    "one_frame_brightness_reversals": [],
+    "brightness_steps": [
+      [
+        1581,
+        1582
+      ]
+    ],
+    "brightness_steps_at_edit": [
+      [
+        1595,
+        1595
+      ],
+      [
+        4242,
+        4242
+      ],
+      [
+        5058,
+        5058
+      ],
+      [
+        5238,
+        5238
+      ],
+      [
+        5565,
+        5565
+      ],
+      [
+        7244,
+        7244
+      ],
+      [
+        7373,
+        7373
+      ],
+      [
+        7502,
+        7502
+      ],
+      [
+        7581,
+        7581
+      ],
+      [
+        7631,
+        7631
+      ],
+      [
+        8045,
+        8045
+      ]
+    ],
+    "review": true
+  },
+  "review": true
+}
