@@ -1,0 +1,1594 @@
+{
+  "history": [
+    {
+      "start": 2.512,
+      "seconds": 0.555,
+      "date": "2023.05.22",
+      "commands": [
+        {
+          "src": null,
+          "dst": 0,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": null,
+          "dst": 1,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": null,
+          "dst": 2,
+          "mode": "on",
+          "delay": 0.052,
+          "plane": 1.16
+        },
+        {
+          "src": null,
+          "dst": 3,
+          "mode": "on",
+          "delay": 0.078,
+          "plane": 0.757
+        }
+      ]
+    },
+    {
+      "start": 3.79,
+      "seconds": 0.675,
+      "date": "2024.03.05",
+      "commands": [
+        {
+          "src": 0,
+          "dst": 0,
+          "mode": "hold",
+          "delay": 0,
+          "plane": 0
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "mode": "hold",
+          "delay": 0.024,
+          "plane": 0
+        },
+        {
+          "src": 2,
+          "dst": 2,
+          "mode": "hold",
+          "delay": 0.053,
+          "plane": 0
+        },
+        {
+          "src": 3,
+          "dst": 3,
+          "mode": "hold",
+          "delay": 0.095,
+          "plane": 0
+        },
+        {
+          "src": null,
+          "dst": 4,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": null,
+          "dst": 6,
+          "mode": "on",
+          "delay": 0.052,
+          "plane": 1.16
+        },
+        {
+          "src": null,
+          "dst": 7,
+          "mode": "on",
+          "delay": 0.078,
+          "plane": 0.757
+        }
+      ]
+    },
+    {
+      "start": 4.748,
+      "seconds": 0.674,
+      "date": "2024.03.07",
+      "commands": [
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "mode": "hold",
+          "delay": 0,
+          "plane": 1.392
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "mode": "hold",
+          "delay": 0.033,
+          "plane": 0
+        },
+        {
+          "src": null,
+          "dst": 2,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.719
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.031,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 4,
+          "mode": "on",
+          "delay": 0.117,
+          "plane": 1.25
+        },
+        {
+          "src": 3,
+          "dst": 5,
+          "mode": "yield",
+          "delay": 0.093,
+          "plane": -0.155
+        },
+        {
+          "src": 4,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.124,
+          "plane": -0.155
+        },
+        {
+          "src": 5,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.155,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 5.658,
+      "seconds": 0.595,
+      "date": "2024.03.26",
+      "commands": [
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "mode": "chase",
+          "delay": 0,
+          "plane": 1.392
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "mode": "yield",
+          "delay": 0.031,
+          "plane": -0.155
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "mode": "yield",
+          "delay": 0.062,
+          "plane": -0.155
+        },
+        {
+          "src": 4,
+          "dst": 3,
+          "mode": "chase",
+          "delay": 0.099,
+          "plane": 0.757
+        },
+        {
+          "src": 3,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.124,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 5,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.186,
+          "plane": -0.155
+        },
+        {
+          "src": 6,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.217,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 6.501,
+      "seconds": 0.561,
+      "date": "2024.04.11",
+      "commands": [
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": null,
+          "dst": 0,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.392
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "mode": "yield",
+          "delay": 0.024,
+          "plane": -0.155
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "mode": "yield",
+          "delay": 0.052,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.075,
+          "plane": -0.155
+        },
+        {
+          "src": 3,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.102,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 4,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.054,
+          "plane": -0.155
+        },
+        {
+          "src": 5,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.076,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 7.312,
+      "seconds": 0.489,
+      "date": "2024.05.15",
+      "commands": [
+        {
+          "src": 5,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.052,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": null,
+          "dst": 0,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.392
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "mode": "yield",
+          "delay": 0.024,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 2,
+          "mode": "hold",
+          "delay": 0.05,
+          "plane": 0
+        },
+        {
+          "src": 1,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.082,
+          "plane": -0.155
+        },
+        {
+          "src": 3,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.105,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 4,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.06,
+          "plane": -0.155
+        },
+        {
+          "src": 6,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.089,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 8.027,
+      "seconds": 0.472,
+      "date": "2024.05.27",
+      "commands": [
+        {
+          "src": 5,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.052,
+          "plane": -1
+        },
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "mode": "hold",
+          "delay": 0,
+          "plane": 0
+        },
+        {
+          "src": null,
+          "dst": 1,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": null,
+          "dst": 2,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 1,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.068,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.107,
+          "plane": -0.155
+        },
+        {
+          "src": 3,
+          "dst": 5,
+          "mode": "yield",
+          "delay": 0.143,
+          "plane": -0.155
+        },
+        {
+          "src": 4,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.008,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 7,
+          "mode": "on",
+          "delay": 0.052,
+          "plane": 1.16
+        }
+      ]
+    },
+    {
+      "start": 8.751,
+      "seconds": 0.372,
+      "date": "2024.08.23",
+      "commands": [
+        {
+          "src": 1,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.052,
+          "plane": -1
+        },
+        {
+          "src": 4,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.078,
+          "plane": -1
+        },
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": null,
+          "dst": 0,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": null,
+          "dst": 1,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 0,
+          "dst": 2,
+          "mode": "yield",
+          "delay": 0.067,
+          "plane": -0.155
+        },
+        {
+          "src": 3,
+          "dst": 3,
+          "mode": "hold",
+          "delay": 0.092,
+          "plane": 0
+        },
+        {
+          "src": 5,
+          "dst": 4,
+          "mode": "chase",
+          "delay": 0.123,
+          "plane": 0.757
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0.052,
+          "plane": 1.16
+        },
+        {
+          "src": 2,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.081,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 7,
+          "mode": "on",
+          "delay": 0.078,
+          "plane": 0.757
+        }
+      ]
+    },
+    {
+      "start": 9.295,
+      "seconds": 0.389,
+      "date": "2025.01.28",
+      "commands": [
+        {
+          "src": 4,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.078,
+          "plane": -1
+        },
+        {
+          "src": 5,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.052,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": null,
+          "dst": 0,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "mode": "yield",
+          "delay": 0.022,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 2,
+          "mode": "hold",
+          "delay": 0.059,
+          "plane": 0
+        },
+        {
+          "src": null,
+          "dst": 3,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 3,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.049,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0.052,
+          "plane": 1.16
+        },
+        {
+          "src": 6,
+          "dst": 6,
+          "mode": "hold",
+          "delay": 0.079,
+          "plane": 0
+        },
+        {
+          "src": 1,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.116,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 9.875,
+      "seconds": 0.412,
+      "date": "2025.02.05",
+      "commands": [
+        {
+          "src": 5,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.052,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "mode": "hold",
+          "delay": 0,
+          "plane": 0
+        },
+        {
+          "src": 6,
+          "dst": 1,
+          "mode": "chase",
+          "delay": 0.033,
+          "plane": 1.317
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "mode": "yield",
+          "delay": 0.075,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.11,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 4,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 3,
+          "dst": 5,
+          "mode": "yield",
+          "delay": 0.037,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 6,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 4,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.059,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 10.776,
+      "seconds": 0.377,
+      "date": "2025.03.30",
+      "commands": [
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": null,
+          "dst": 0,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": null,
+          "dst": 1,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 3,
+          "dst": 2,
+          "mode": "chase",
+          "delay": 0.061,
+          "plane": 0.757
+        },
+        {
+          "src": 5,
+          "dst": 3,
+          "mode": "chase",
+          "delay": 0.085,
+          "plane": 0.897
+        },
+        {
+          "src": 0,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.116,
+          "plane": -0.155
+        },
+        {
+          "src": 1,
+          "dst": 5,
+          "mode": "yield",
+          "delay": 0.011,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.042,
+          "plane": -0.155
+        },
+        {
+          "src": 4,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.068,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 11.315,
+      "seconds": 0.349,
+      "date": "2025.06.24",
+      "commands": [
+        {
+          "src": 4,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.078,
+          "plane": -1
+        },
+        {
+          "src": null,
+          "dst": 0,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "mode": "yield",
+          "delay": 0.04,
+          "plane": -0.155
+        },
+        {
+          "src": 6,
+          "dst": 2,
+          "mode": "chase",
+          "delay": 0.078,
+          "plane": 1.177
+        },
+        {
+          "src": 3,
+          "dst": 3,
+          "mode": "hold",
+          "delay": 0.103,
+          "plane": 0
+        },
+        {
+          "src": 1,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.008,
+          "plane": -0.155
+        },
+        {
+          "src": 5,
+          "dst": 5,
+          "mode": "hold",
+          "delay": 0.046,
+          "plane": 0
+        },
+        {
+          "src": 2,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.079,
+          "plane": -0.155
+        },
+        {
+          "src": 7,
+          "dst": 7,
+          "mode": "hold",
+          "delay": 0.115,
+          "plane": 0
+        }
+      ]
+    },
+    {
+      "start": 11.806,
+      "seconds": 0.302,
+      "date": "2025.07.17",
+      "commands": [
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "mode": "hold",
+          "delay": 0,
+          "plane": 0
+        },
+        {
+          "src": null,
+          "dst": 1,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "mode": "yield",
+          "delay": 0.028,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.052,
+          "plane": -0.155
+        },
+        {
+          "src": 3,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.085,
+          "plane": -0.155
+        },
+        {
+          "src": 4,
+          "dst": 5,
+          "mode": "yield",
+          "delay": 0.008,
+          "plane": -0.155
+        },
+        {
+          "src": 5,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.042,
+          "plane": -0.155
+        },
+        {
+          "src": 6,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.078,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 12.228,
+      "seconds": 0.301,
+      "date": "2025.08.04",
+      "commands": [
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "mode": "hold",
+          "delay": 0,
+          "plane": 0
+        },
+        {
+          "src": null,
+          "dst": 1,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "mode": "yield",
+          "delay": 0.042,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.072,
+          "plane": -0.155
+        },
+        {
+          "src": 3,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.1,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 4,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.06,
+          "plane": -0.155
+        },
+        {
+          "src": 5,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.101,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 12.668,
+      "seconds": 0.287,
+      "date": "2025.09.08",
+      "commands": [
+        {
+          "src": 4,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.078,
+          "plane": -1
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "mode": "hold",
+          "delay": 0,
+          "plane": 0
+        },
+        {
+          "src": 5,
+          "dst": 1,
+          "mode": "chase",
+          "delay": 0.038,
+          "plane": 1.177
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "mode": "yield",
+          "delay": 0.069,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.013,
+          "plane": -0.155
+        },
+        {
+          "src": 3,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.039,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 6,
+          "dst": 6,
+          "mode": "hold",
+          "delay": 0.028,
+          "plane": 0
+        },
+        {
+          "src": 7,
+          "dst": 7,
+          "mode": "hold",
+          "delay": 0.061,
+          "plane": 0
+        }
+      ]
+    },
+    {
+      "start": 13.083,
+      "seconds": 0.282,
+      "date": "2025.11.26",
+      "commands": [
+        {
+          "src": 5,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.052,
+          "plane": -1
+        },
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": null,
+          "dst": 0,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "mode": "yield",
+          "delay": 0.029,
+          "plane": -0.155
+        },
+        {
+          "src": 3,
+          "dst": 2,
+          "mode": "chase",
+          "delay": 0.063,
+          "plane": 0.757
+        },
+        {
+          "src": 4,
+          "dst": 3,
+          "mode": "chase",
+          "delay": 0.088,
+          "plane": 0.757
+        },
+        {
+          "src": null,
+          "dst": 4,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 7,
+          "dst": 5,
+          "mode": "chase",
+          "delay": 0.052,
+          "plane": 0.897
+        },
+        {
+          "src": 2,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.089,
+          "plane": -0.155
+        },
+        {
+          "src": 1,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.004,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 13.508,
+      "seconds": 0.26,
+      "date": "2026.02.26",
+      "commands": [
+        {
+          "src": 2,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 3,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 4,
+          "dst": 0,
+          "mode": "chase",
+          "delay": 0,
+          "plane": 1.177
+        },
+        {
+          "src": null,
+          "dst": 1,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": null,
+          "dst": 2,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 0,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.058,
+          "plane": -0.155
+        },
+        {
+          "src": 5,
+          "dst": 4,
+          "mode": "chase",
+          "delay": 0.005,
+          "plane": 0.757
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0.052,
+          "plane": 1.16
+        },
+        {
+          "src": null,
+          "dst": 6,
+          "mode": "on",
+          "delay": 0.078,
+          "plane": 0.757
+        },
+        {
+          "src": 1,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.011,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 13.907,
+      "seconds": 0.258,
+      "date": "2026.05.27",
+      "commands": [
+        {
+          "src": 4,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.078,
+          "plane": -1
+        },
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "mode": "chase",
+          "delay": 0,
+          "plane": 0.757
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "mode": "yield",
+          "delay": 0.038,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 2,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 5,
+          "dst": 3,
+          "mode": "chase",
+          "delay": 0.041,
+          "plane": 0.897
+        },
+        {
+          "src": 2,
+          "dst": 4,
+          "mode": "yield",
+          "delay": 0.081,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 5,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 3,
+          "dst": 6,
+          "mode": "yield",
+          "delay": 0.051,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 7,
+          "mode": "on",
+          "delay": 0.052,
+          "plane": 1.16
+        }
+      ]
+    },
+    {
+      "start": 14.294,
+      "seconds": 0.263,
+      "date": "2026.08.27",
+      "commands": [
+        {
+          "src": 3,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 6,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.026,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "mode": "hold",
+          "delay": 0,
+          "plane": 0
+        },
+        {
+          "src": 2,
+          "dst": 1,
+          "mode": "chase",
+          "delay": 0.04,
+          "plane": 0.757
+        },
+        {
+          "src": 5,
+          "dst": 2,
+          "mode": "chase",
+          "delay": 0.071,
+          "plane": 1.037
+        },
+        {
+          "src": 1,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.013,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 4,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 4,
+          "dst": 5,
+          "mode": "yield",
+          "delay": 0.026,
+          "plane": -0.155
+        },
+        {
+          "src": null,
+          "dst": 6,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": null,
+          "dst": 7,
+          "mode": "on",
+          "delay": 0.052,
+          "plane": 1.16
+        }
+      ]
+    },
+    {
+      "start": 14.674,
+      "seconds": 0.252,
+      "date": "2026.11.22",
+      "commands": [
+        {
+          "src": 0,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.078,
+          "plane": -1
+        },
+        {
+          "src": 1,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.052,
+          "plane": -1
+        },
+        {
+          "src": 5,
+          "dst": 0,
+          "mode": "chase",
+          "delay": 0,
+          "plane": 1.317
+        },
+        {
+          "src": null,
+          "dst": 1,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": null,
+          "dst": 2,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        },
+        {
+          "src": 3,
+          "dst": 3,
+          "mode": "hold",
+          "delay": 0.058,
+          "plane": 0
+        },
+        {
+          "src": 4,
+          "dst": 4,
+          "mode": "hold",
+          "delay": 0.004,
+          "plane": 0
+        },
+        {
+          "src": 6,
+          "dst": 5,
+          "mode": "chase",
+          "delay": 0.029,
+          "plane": 0.757
+        },
+        {
+          "src": 7,
+          "dst": 6,
+          "mode": "chase",
+          "delay": 0.053,
+          "plane": 0.757
+        },
+        {
+          "src": 2,
+          "dst": 7,
+          "mode": "yield",
+          "delay": 0.084,
+          "plane": -0.155
+        }
+      ]
+    },
+    {
+      "start": 15.047,
+      "seconds": 0.245,
+      "date": "2026.12.24",
+      "commands": [
+        {
+          "src": 5,
+          "dst": null,
+          "mode": "off",
+          "delay": 0.052,
+          "plane": -1
+        },
+        {
+          "src": 7,
+          "dst": null,
+          "mode": "off",
+          "delay": 0,
+          "plane": -1
+        },
+        {
+          "src": null,
+          "dst": 0,
+          "mode": "on",
+          "delay": 0,
+          "plane": 1.34
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "mode": "yield",
+          "delay": 0.025,
+          "plane": -0.155
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "mode": "yield",
+          "delay": 0.058,
+          "plane": -0.155
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "mode": "yield",
+          "delay": 0.007,
+          "plane": -0.155
+        },
+        {
+          "src": 4,
+          "dst": 4,
+          "mode": "hold",
+          "delay": 0.041,
+          "plane": 0
+        },
+        {
+          "src": 3,
+          "dst": 5,
+          "mode": "yield",
+          "delay": 0.07,
+          "plane": -0.155
+        },
+        {
+          "src": 6,
+          "dst": 6,
+          "mode": "hold",
+          "delay": 0.008,
+          "plane": 0
+        },
+        {
+          "src": null,
+          "dst": 7,
+          "mode": "on",
+          "delay": 0.026,
+          "plane": 1.25
+        }
+      ]
+    }
+  ],
+  "aa": 15.428
+}

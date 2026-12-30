@@ -1,0 +1,17 @@
+{
+  "basis": "单卡 FP8 非稀疏理论峰值",
+  "unit": "TFLOPS",
+  "ascend": {
+    "device": "昇腾 950DT",
+    "value": 973,
+    "component": "Cube",
+    "url": "https://public-download.obs.cn-east-2.myhuaweicloud.com/ascend/%E6%98%87%E8%85%BE950%20NPU%E6%9E%B6%E6%9E%84%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf"
+  },
+  "b300": {
+    "device": "HGX B300",
+    "value": 4500,
+    "component": "单 GPU，FP8 张量核心，稀疏数值 9 PFLOPS 的一半",
+    "url": "https://dam-cdn.nvd.orangelogic.com/AssetLink/1k0p832eq8r5ca0u5383ie5o4tp3bst1.pdf#page=5"
+  },
+  "label": "取 973 / 4500 约 0.216 的倒数，约 4.63。标尺按原数绘制，第五格占 608 / 973。"
+}

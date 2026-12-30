@@ -1,0 +1,17 @@
+{
+  "sha256_source": "a0cc1a2f564eccbcac1e029d332c46ec22db36e5cdadfaf5da765fff08a8480b",
+  "sample_rate": 44100,
+  "in_sample": 1800897,
+  "out_sample_exclusive": 8305647,
+  "in_s": 40.836666666666666,
+  "out_s": 188.33666666666667,
+  "stereo_frames": 6504750,
+  "program_frames": 8850,
+  "constant_gain_db": -4.3,
+  "head_ramp": 2940,
+  "tail_ramp": 735,
+  "bed_sha256": "b50d4f6ce252562d7d61dc6297105ccfdb6c396efd0e6590315c3ab1cb258414",
+  "peak_dbfs": -4.1727,
+  "additional_tracks": [],
+  "note": "原片剪辑参数与校验值，仅供有权使用对应原文件的创作者核验。公开版默认使用等长静音。"
+}

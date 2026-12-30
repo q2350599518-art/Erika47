@@ -1,0 +1,173 @@
+{
+  "title": "全球主要AI团队可用算力",
+  "date": "2026年底估计 · B300等效卡数",
+  "published": "2026-12",
+  "source": "https://techstatecraft.org/compute",
+  "table": "https://arxiv.org/pdf/2612.07852#page=131",
+  "reference": "Center for Technology & Statecraft · A US-China Net Assessment in AI Compute · Figure 3, Compute access of leading US and Chinese AI companies at end-2026, in 8-bit B300e · PDF Figure 11, Appendix C–D, p.131",
+  "definition": "团队可用算力，包括自有、母公司分配、租赁等资源。按相对于 NVIDIA B300 的稠密 8 位峰值计，优先取 FP8，缺失时按 INT8。在此不使用带宽列。所有数量为估计中位数，与实物张数、实际应用速度及模型能力有别。",
+  "unit_B300e": 10000,
+  "fill": "红蓝阵列每块折合 1 万张 B300。中国企业使用总量与 OpenAI 团队可用量，分别为 210 与 180 块。",
+  "rows": [
+    {
+      "name": "OpenAI",
+      "rank": 1,
+      "region": "US",
+      "median_B300e": 1800000,
+      "interval_80_B300e": [
+        1400000,
+        2400000
+      ],
+      "mark": "chatgpt"
+    },
+    {
+      "name": "Anthropic",
+      "rank": 1,
+      "region": "US",
+      "median_B300e": 1800000,
+      "interval_80_B300e": [
+        1300000,
+        2500000
+      ],
+      "mark": "anthropic"
+    },
+    {
+      "name": "Google DeepMind",
+      "rank": 3,
+      "region": "US",
+      "median_B300e": 1400000,
+      "interval_80_B300e": [
+        800000,
+        2100000
+      ],
+      "mark": "google"
+    },
+    {
+      "name": "Meta MSL",
+      "rank": 4,
+      "region": "US",
+      "median_B300e": 1100000,
+      "interval_80_B300e": [
+        600000,
+        1500000
+      ],
+      "mark": "llama_icon"
+    },
+    {
+      "name": "SpaceXSI",
+      "rank": 5,
+      "region": "US",
+      "median_B300e": 720000,
+      "interval_80_B300e": [
+        450000,
+        970000
+      ],
+      "mark": "spacexsi"
+    },
+    {
+      "name": "字节跳动 Seed",
+      "rank": 6,
+      "region": "CN",
+      "median_B300e": 350000,
+      "interval_80_B300e": [
+        180000,
+        690000
+      ],
+      "mark": "bytedance"
+    },
+    {
+      "name": "阿里巴巴 Qwen",
+      "rank": 7,
+      "region": "CN",
+      "median_B300e": 110000,
+      "interval_80_B300e": [
+        50000,
+        200000
+      ],
+      "mark": "qwen"
+    },
+    {
+      "name": "腾讯 混元",
+      "rank": 8,
+      "region": "CN",
+      "median_B300e": 80000,
+      "interval_80_B300e": [
+        30000,
+        170000
+      ],
+      "mark": "hunyuan"
+    },
+    {
+      "name": "智谱 GLM",
+      "rank": 9,
+      "region": "CN",
+      "median_B300e": 44000,
+      "interval_80_B300e": [
+        23000,
+        91000
+      ],
+      "mark": "glm"
+    },
+    {
+      "name": "MiniMax",
+      "rank": 10,
+      "region": "CN",
+      "median_B300e": 38000,
+      "interval_80_B300e": [
+        24000,
+        58000
+      ],
+      "mark": "minimax"
+    },
+    {
+      "name": "DeepSeek",
+      "rank": 11,
+      "region": "CN",
+      "median_B300e": 35000,
+      "interval_80_B300e": [
+        20000,
+        64000
+      ],
+      "mark": "deepseek"
+    },
+    {
+      "name": "月之暗面",
+      "rank": 12,
+      "region": "CN",
+      "median_B300e": 33000,
+      "interval_80_B300e": [
+        16000,
+        65000
+      ],
+      "mark": "moonshot"
+    }
+  ],
+  "qualifier": "中位估计，含租用资源",
+  "ruler": {
+    "max_B300e": 1800000,
+    "large_tick": 300000,
+    "length": 10.27
+  },
+  "array": {
+    "CN": {
+      "median": 2100000,
+      "interval_80": [
+        1400000,
+        2900000
+      ],
+      "label": "中国企业使用 · 含境外",
+      "source": "Figure 2, Use, China"
+    },
+    "US": {
+      "median": 1800000,
+      "interval_80": [
+        1400000,
+        2400000
+      ],
+      "label": "OpenAI 团队可用",
+      "source": "Figure 3, OpenAI"
+    },
+    "pitch": 1.0,
+    "rows": 15
+  }
+}
