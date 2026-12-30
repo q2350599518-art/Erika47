@@ -1,0 +1,203 @@
+[
+  {
+    "url": "https://artificialanalysis.ai/trends",
+    "retrieved_utc": "2026-12-29T03:26:01Z",
+    "response_sha256": "f2cb875a27f5e58ae0f12560baec1bcfff7e8db51e544ed7df9ca585acc14da2",
+    "creator_fields": [
+      {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "slug": "openai",
+        "name": "OpenAI",
+        "logo": "/img/logos/openai.svg",
+        "color": "#1f1f1f",
+        "country": "us"
+      },
+      {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "slug": "anthropic",
+        "name": "Anthropic",
+        "logo": "/img/logos/anthropic.svg",
+        "color": "#cc785c",
+        "country": "us"
+      },
+      {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "slug": "google",
+        "name": "Google",
+        "logo": "/img/logos/google.svg",
+        "color": "#34A853",
+        "country": "us"
+      },
+      {
+        "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+        "slug": "meta",
+        "name": "Meta",
+        "logo": "/img/logos/meta.svg",
+        "color": "#0089f4",
+        "country": "us"
+      },
+      {
+        "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
+        "slug": "minimax",
+        "name": "MiniMax",
+        "logo": "/img/logos/minimax.svg",
+        "color": "#EB3568",
+        "country": "cn"
+      },
+      {
+        "id": "0a177021-87dd-4250-9a37-f01df196bfe0",
+        "slug": "kimi",
+        "name": "Kimi",
+        "logo": "/img/logos/kimi.jpg",
+        "color": "#047AFE",
+        "country": "cn"
+      },
+      {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "slug": "alibaba",
+        "name": "Alibaba",
+        "logo": "/img/logos/alibaba.svg",
+        "color": "#ff7018",
+        "country": "cn"
+      },
+      {
+        "id": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
+        "slug": "deepseek",
+        "name": "DeepSeek",
+        "logo": "/img/logos/deepseek.svg",
+        "color": "#2243e6",
+        "country": "cn"
+      },
+      {
+        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+        "slug": "mistral",
+        "name": "Mistral",
+        "logo": "/img/logos/mistral.svg",
+        "color": "#f32e02",
+        "country": "fr"
+      },
+      {
+        "id": "67437eb6-7dc1-4e93-befd-22c8b8ec2065",
+        "slug": "zai",
+        "name": "Z.ai",
+        "logo": "/img/logos/zai.svg",
+        "color": "#1c7ff8",
+        "country": "cn"
+      },
+      {
+        "id": "bb5a4e55-7969-4ab4-8702-3b9fd6547dc2",
+        "slug": "aws",
+        "name": "Amazon",
+        "logo": "/img/logos/amazon.svg",
+        "color": "#FF9900",
+        "country": "us"
+      },
+      {
+        "id": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
+        "slug": "xai",
+        "name": "SpaceXAI",
+        "logo": "/img/logos/spacexai.svg",
+        "color": "#736cd3",
+        "country": "us"
+      },
+      {
+        "id": "8f3f9fdd-e42f-4814-a35e-5da1925b539b",
+        "slug": "thinking-machines",
+        "name": "Thinking Machines",
+        "logo": "/img/logos/thinking-machines.svg",
+        "color": "#676767",
+        "country": "us"
+      },
+      {
+        "id": "4df238a9-d4fd-4cf2-ab1e-d12956c41f9b",
+        "slug": "inclusionai",
+        "name": "InclusionAI",
+        "logo": "/img/logos/inclusionai.jpg",
+        "color": "#4fb5ff",
+        "country": "cn"
+      }
+    ]
+  },
+  {
+    "url": "https://artificialanalysis.ai/models/subq-savant-1-5",
+    "retrieved_utc": "2026-12-29T03:26:28Z",
+    "response_sha256": "c9610bc1da1119aecf497099b63b2b58590cde56ae047de611dd8572ab415d12",
+    "creator_fields": [
+      {
+        "id": "7c56e379-c9f9-4fd7-b075-68f09b95b6c2",
+        "slug": "subquadratic",
+        "name": "Subquadratic",
+        "logo": "/img/logos/subquadratic.svg",
+        "color": "#000000",
+        "country": null
+      }
+    ]
+  },
+  {
+    "url": "https://artificialanalysis.ai/models/step-5",
+    "retrieved_utc": "2026-12-29T03:26:28Z",
+    "response_sha256": "f84b562bbb9ec94f0b3e1bf0676cd584ace3b4bc8aff2766ecfe1499ab4bb624",
+    "creator_fields": [
+      {
+        "id": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
+        "slug": "stepfun",
+        "name": "StepFun",
+        "logo": "/img/logos/stepfun.svg",
+        "color": "#00F5E7",
+        "country": "cn"
+      }
+    ]
+  },
+  {
+    "url": "https://artificialanalysis.ai/models/tencent-hy4",
+    "retrieved_utc": "2026-12-29T03:26:29Z",
+    "response_sha256": "61ae72e408f46fdc610cc10d8220939cb42bacbf6b5c7a30029361d88045e3d6",
+    "creator_fields": [
+      {
+        "id": "a4e5bd55-a6cd-4dcf-8d4a-1d9643cd3826",
+        "slug": "tencent",
+        "name": "Tencent",
+        "logo": "/img/logos/tencent-hy.svg",
+        "color": "#5CB9FF",
+        "country": "cn"
+      }
+    ]
+  },
+  {
+    "url": "https://artificialanalysis.ai/models/ernie-5-5-flash",
+    "retrieved_utc": "2026-12-29T03:26:30Z",
+    "response_sha256": "912eba287778a4fb5dd1f50148f755e282c0974795fcd178282d3a7dd19ed230",
+    "creator_fields": [
+      {
+        "id": "bfb6e769-2456-4027-a6da-e9e05b627a21",
+        "slug": "baidu",
+        "name": "Baidu",
+        "logo": "/img/logos/baidu.svg",
+        "color": "#2436d8",
+        "country": "cn"
+      }
+    ]
+  },
+  {
+    "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+    "retrieved_utc": "2026-12-29T03:26:30Z",
+    "response_sha256": "c810ff52fca24503620767c1abb18d669cdb65909498e7093fbe2fe0fb83590e",
+    "creator_fields": [
+      {
+        "id": "5147c8b4-61d5-4070-9324-8adf8aa144c2",
+        "slug": "xiaomi",
+        "name": "Xiaomi",
+        "logo": "/img/logos/xiaomi.svg",
+        "color": "#ff6900",
+        "country": "cn"
+      }
+    ]
+  },
+  {
+    "url": "https://subq.ai/subq-savant-1-5",
+    "retrieved_utc": "2026-12-29T03:27:06Z",
+    "name": "Subquadratic",
+    "evidence": "Subquadratic is a US-based AI research company",
+    "country": "us"
+  }
+]

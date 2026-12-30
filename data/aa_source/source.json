@@ -1,0 +1,10 @@
+{
+  "url": "https://artificialanalysis.ai/leaderboards/models",
+  "retrieved_utc": "2026-12-29T03:24:45Z",
+  "response_sha256": "9660bd07e5503634764f073ff1fc62a48ea933de90b99196e86983edb256c8be",
+  "raw_table_sha256": "5610e4cf9fea9c273b99f0cc87f7f079f80038722c5740c97142a5fa1a43112a",
+  "initial_models_sha256": "8446ea8ccad514ac8bacac133a639a0377909a72bbc130a5e8d5ceceb290cc5c",
+  "scope": "Status: Current. Weights, Size, Price, Reasoning: All. Default, collapsed rows.",
+  "metric": "Artificial Analysis Intelligence Index",
+  "country_fields_sha256": "f7da63bb910ecfb80b73447cabf1edae5b6e347b85d2cb86de7ae63d5cd8a8ed"
+}
