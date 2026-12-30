@@ -1,0 +1,7 @@
+* -text
+*.png binary
+*.jpg binary
+*.ttf binary
+*.npy binary
+*.npz binary
+*.gif binary
